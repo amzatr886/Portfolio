@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance Analyst Portfolio</title>
+<style>
+:root{--bg:#f7f8fa;--card:#ffffff;--text:#14213d;--muted:#5b6478;--accent:#0f766e;--accent-soft:#e6f4f2;--line:#e3e6ec;--warn:#b45309}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0e1420;--card:#161e2d;--text:#e8edf5;--muted:#9aa5b8;--accent:#2dd4bf;--accent-soft:#12302d;--line:#26314a;--warn:#f59e0b}}
+:root[data-theme="dark"]{--bg:#0e1420;--card:#161e2d;--text:#e8edf5;--muted:#9aa5b8;--accent:#2dd4bf;--accent-soft:#12302d;--line:#26314a;--warn:#f59e0b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+</style>
+</head>
+<body>
+<header>
+<div style="max-width:960px;margin:0 auto;padding:56px 16px 40px">
+<p style="margin:0 0 8px;color:var(--accent);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:13px">Entry-level Finance Analyst · Lagos, Nigeria</p>
+<h1 style="margin:0 0 12px;font-size:clamp(30px,6vw,46px);line-height:1.15">Amzat Ridwan</h1>
+<p style="margin:0 0 20px;font-size:18px;color:var(--muted);max-width:660px">I build three-statement models and valuations (DCF, trading comparables, precedent transactions) for Nigerian companies, and I tie the assumptions to the macro picture: bond yields, GDP growth, inflation and interest rates.</p>
+<p style="margin:0;display:flex;flex-wrap:wrap;gap:10px">
+<a href="#case-studies" style="background:var(--accent);color:#fff;text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:600">See my case studies</a>
+<a href="#contact" style="border:1px solid var(--line);color:var(--text);text-decoration:none;padding:10px 18px;border-radius:8px;font-weight:600">Contact me</a>
+</p>
+</div>
+</header>
+
+<style>
+.wrap{max-width:960px;margin:0 auto;padding:32px 16px}
+h2{font-size:24px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--muted);font-size:14px}
+.ph{color:var(--warn);font-weight:600}
+</style>
+<section class="wrap" id="skills">
+<h2>What I do</h2>
+<div class="grid">
+<div class="card"><h3>Financial modelling</h3><p>Driver-based three-statement models with balance checks, cash flow and borrowing schedules.</p></div>
+<div class="card"><h3>Valuation</h3><p>FCFF DCF with a built-up WACC, precedent transactions and comparables, with discounts for marketability and control.</p></div>
+<div class="card"><h3>Financial statement analysis</h3><p>Common-size statements and 40+ ratios across growth, profitability, liquidity, leverage and efficiency.</p></div>
+<div class="card"><h3>Macro linkage</h3><p>Risk-free rate from DMO bond yields and terminal growth from IMF long-run GDP forecasts for Nigeria.</p></div>
+</div>
+</section>
+
+<style>
+.cs{display:grid;gap:16px}
+.cs .card{padding:22px}
+.cs .card p{margin-bottom:8px}
+.tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;margin:0 6px 10px 0}
+.kpis{display:flex;flex-wrap:wrap;gap:18px;margin:14px 0}
+.kpis div{min-width:120px}
+.kpis b{display:block;font-size:20px}
+.kpis span{font-size:12px;color:var(--muted)}
+.links{margin-top:12px}
+.links a{color:var(--accent);font-weight:600;margin-right:16px;font-size:14px}
+.note{font-size:13px;color:var(--muted)}
+</style>
+<section class="wrap" id="case-studies">
+<h2>Case studies</h2>
+<p class="note" style="margin:-8px 0 16px">Links in <span class="ph">orange</span> are placeholders until the files are uploaded.</p>
+<div class="cs">
+
+<article class="card">
+<span class="tag">Financial statement analysis</span><span class="tag">Equity research</span>
+<h3 style="font-size:19px">BUA Cement vs Dangote Cement: FY2025 comparative analysis</h3>
+<p>Compared BUA Cement with Dangote Cement (Group and Nigeria-only Company) from the FY2025 audited reports. I normalised units, moved FX, related-party balances and customer advances onto a like-for-like basis, then built common-size statements and about 40 ratios.</p>
+<div class="kpis">
+<div><b>+382%</b><span>BUA profit after tax growth</span></div>
+<div><b>52.9%</b><span>BUA return on equity</span></div>
+<div><b>15.9% vs 5.4%</b><span>Distribution cost, Dangote Group vs BUA</span></div>
+<div><b>1.82x → 0.44x</b><span>BUA net debt / adj. EBITDA</span></div>
+</div>
+<p><b>Finding:</b> Dangote leads on scale and gross margin (62.0%), but its haulage costs bring operating margin to within 2 points of BUA. Dangote Company's 31% profit drop came from FX swings, not weaker operations, since its operating profit rose 63%.</p>
+<p class="links"><a href="#" class="ph">Workbook (Excel)</a><a href="#" class="ph">Slides (PDF)</a></p>
+</article>
+
+<article class="card">
+<span class="tag">DCF</span><span class="tag">Macro linkage</span>
+<h3 style="font-size:19px">Niya Foods &amp; Dairy Products: DCF valuation</h3>
+<p>Five-year model of a private Nigerian food and dairy company, with an FCFF DCF. WACC is built from the DMO bond yield, Damodaran's equity risk premium and an emerging-market beverage beta relevered for Niya's capital structure.</p>
+<div class="kpis">
+<div><b>21.3%</b><span>WACC</span></div>
+<div><b>4.18%</b><span>Terminal growth (IMF Nigeria GDP)</span></div>
+<div><b>₦56.2bn</b><span>Enterprise value</span></div>
+<div><b>₦41.7bn</b><span>Equity value after 15% marketability discount</span></div>
+</div>
+<p><b>Approach:</b> FCFF from EBITDA less working capital, tax and capex; terminal value by Gordon growth; net debt of ₦7.2bn deducted to reach equity value.</p>
+<p class="links"><a href="#" class="ph">Model (Excel)</a></p>
+</article>
+
+<article class="card">
+<span class="tag">Precedent transactions</span><span class="tag">M&amp;A</span>
+<h3 style="font-size:19px">Niya Foods &amp; Dairy Products: valuing a 30% stake</h3>
+<p>Screened five Nigerian food and beverage deals and kept the three minority-stake transactions that fit, then applied their EV/EBITDA range to Niya's ₦20.5bn EBITDA.</p>
+<div class="kpis">
+<div><b>6.4x</b><span>Median EV/EBITDA</span></div>
+<div><b>₦131.2bn</b><span>Enterprise value at median</span></div>
+<div><b>₦21.9bn</b><span>Value of 30% stake at median</span></div>
+<div><b>₦9.0bn – ₦57.6bn</b><span>Range, low to high multiple</span></div>
+</div>
+<p class="links"><a href="#" class="ph">Valuation (Excel)</a></p>
+</article>
+
+<article class="card">
+<span class="tag">Financial model</span><span class="tag">Sensitivity</span>
+<h3 style="font-size:19px">FreshBite Nigeria: three-statement forecast model</h3>
+<p>Built a driver-based model for a meal business from FY2026 to FY2029, covering the revenue build, income statement, cash flow and a balanced balance sheet, then tested how each growth assumption moves EBITDA.</p>
+<div class="kpis">
+<div><b>₦184.9m</b><span>FY2029 revenue</span></div>
+<div><b>31.0% → 36.9%</b><span>EBITDA margin, FY2026 to FY2029</span></div>
+<div><b>22.4% vs 15.5%</b><span>EBITDA CAGR vs revenue CAGR</span></div>
+</div>
+<p><b>Finding:</b> price growth has the largest effect. One extra point adds ₦5.3m to FY2029 EBITDA, because price carries no extra cost while volume adds cost of sales.</p>
+<p class="links"><a href="#" class="ph">Model (Excel)</a><a href="#" class="ph">Case brief (PDF)</a></p>
+</article>
+
+<article class="card">
+<span class="tag">Training</span>
+<h3 style="font-size:19px">Finance Analyst training, Edubridge</h3>
+<p>Completed training in financial modelling, valuation and research, which produced the Niya Foods and FreshBite projects above.</p>
+</article>
+</div>
+</section>
+
+<style>
+.contact a{color:var(--accent);font-weight:600}
+footer{max-width:960px;margin:0 auto;padding:24px 16px 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+</style>
+<section class="wrap contact" id="contact">
+<h2>Contact</h2>
+<div class="card">
+<p style="margin:0 0 6px">Open to entry-level roles in financial analysis, equity research, FP&amp;A and investment banking.</p>
+<p style="margin:0">Email: <a href="mailto:ridwan.amzat.ore@gmail.com">ridwan.amzat.ore@gmail.com</a> · LinkedIn: <a href="https://www.linkedin.com/in/amzat-ridwan/">linkedin.com/in/amzat-ridwan</a> · CV: <span class="ph">[link to your CV]</span></p>
+</div>
+</section>
+<footer>© 2026 Amzat Ridwan · Built as a personal portfolio</footer>
+</body>
+</html>
